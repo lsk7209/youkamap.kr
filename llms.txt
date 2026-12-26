@@ -103,13 +103,13 @@
 - 40리터 주유비 계산, 작은 가격 차이가 커지는 순간: https://youkamap.kr/blog/forty-liter-fuel-cost/
 - 휘발유 10원 차이, 그냥 지나쳐도 되는 금액일까: https://youkamap.kr/blog/gasoline-ten-won-gap/
 - 주유소 가격표 보는 법, 리터당 차이를 실제 주유비로 바꾸기: https://youkamap.kr/blog/gas-station-price-board-reading/
-- 유류세 인하 연장되면 기름값은 얼마나 달라질까: https://youkamap.kr/blog/fuel-tax-cut-extension/
-- 셀프주유소가 30~80원 싼 진짜 이유: https://youkamap.kr/blog/self-service-gas-station-cheaper/
-- 서울 25개 구 휘발유 가격 지도: https://youkamap.kr/blog/seoul-district-gasoline-map/
+- 유류세 인하 연장, 7월부터 무엇이 어떻게 바뀌나: https://youkamap.kr/blog/fuel-tax-cut-extension/
+- 셀프주유소가 30~80원 싼 진짜 이유: https://youkamap.kr/blog/self-service-gas-station-price-gap/
+- 서울 25개 구 휘발유 가격 지도 읽는 법: https://youkamap.kr/blog/seoul-district-gasoline-price-map/
 - 경유가 휘발유보다 싸진 날, 무슨 일이 있었나: https://youkamap.kr/blog/diesel-cheaper-than-gasoline/
-- 유가 추세로 보는 7월 기름값 전망: https://youkamap.kr/blog/oil-price-trend-july/
-- 고속도로 주유소는 왜 더 비쌀까: https://youkamap.kr/blog/highway-gas-station-expensive/
+- 유가 추세로 보는 7월 기름값 전망: https://youkamap.kr/blog/july-fuel-price-outlook/
+- 고속도로 주유소는 왜 더 비쌀까: https://youkamap.kr/blog/highway-gas-station-price/
 - LPG 차량, 지금 갈아탈 만할까: https://youkamap.kr/blog/lpg-car-total-cost/
-- 국제유가가 오르면 주유소 가격은 언제 오를까: https://youkamap.kr/blog/international-oil-to-local-price/
-- 지역별 기름값 차이는 왜 계속 벌어질까: https://youkamap.kr/blog/regional-fuel-price-gap/
-- 알뜰주유소와 일반 주유소, 어디가 더 유리할까: https://youkamap.kr/blog/budget-gas-station-vs-normal/
+- 국제유가에서 국내 주유소 가격까지, 2주의 메커니즘: https://youkamap.kr/blog/international-oil-to-domestic-price/
+- 부산·대구·광주, 6월 유가 비교: https://youkamap.kr/blog/regional-fuel-price-comparison-june/
+- 알뜰주유소 vs 일반 주유소, 1년이면 얼마 차이?: https://youkamap.kr/blog/cheap-gas-station-vs-regular-annual-savings/

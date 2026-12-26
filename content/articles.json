@@ -4,9 +4,9 @@
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-06-04T09:00:00+09:00",
-    "title": "유류세 인하 연장되면 기름값은 얼마나 달라질까",
-    "description": "정부 유류세 조정이 휘발유·경유 가격에 반영되는 흐름을 운전자 관점에서 정리했습니다.",
-    "excerpt": "정부 유류세 조정이 휘발유·경유 가격에 반영되는 흐름을 운전자 관점에서 정리했습니다.",
+    "title": "유류세 인하 연장, 7월부터 무엇이 어떻게 바뀌나",
+    "description": "유류세 인하 연장으로 7월부터 무엇이 바뀌는지, 적용 시점과 주유소 가격 반영 시차를 정리합니다.",
+    "excerpt": "유류세 인하 연장으로 7월부터 무엇이 바뀌는지, 적용 시점과 주유소 가격 반영 시차를 정리합니다.",
     "date": "06.04",
     "minutes": "6분",
     "mainKeyword": "유류세 인하",
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "slug": "self-service-gas-station-cheaper",
+    "slug": "self-service-gas-station-price-gap",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-06-04T09:00:00+09:00",
@@ -40,13 +40,13 @@
     ]
   },
   {
-    "slug": "seoul-district-gasoline-map",
+    "slug": "seoul-district-gasoline-price-map",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-06-04T09:00:00+09:00",
-    "title": "서울 25개 구 휘발유 가격 지도",
-    "description": "가장 비싼 구와 가장 싼 구, 그 차이는 리터당 134원.",
-    "excerpt": "가장 비싼 구와 가장 싼 구, 그 차이는 리터당 134원.",
+    "title": "서울 25개 구 휘발유 가격 지도 읽는 법",
+    "description": "서울 구별 휘발유 가격 차이를 평균 대비 비교 방식으로 해석하고 이동 가치 판단 기준을 정리합니다.",
+    "excerpt": "서울 구별 휘발유 가격 차이를 평균 대비 비교 방식으로 해석하고 이동 가치 판단 기준을 정리합니다.",
     "date": "06.04",
     "minutes": "5분",
     "mainKeyword": "서울 휘발유 가격",
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "slug": "oil-price-trend-july",
+    "slug": "july-fuel-price-outlook",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-06-02T09:00:00+09:00",
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "slug": "highway-gas-station-expensive",
+    "slug": "highway-gas-station-price",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-06-01T09:00:00+09:00",
@@ -140,13 +140,13 @@
     ]
   },
   {
-    "slug": "international-oil-to-local-price",
+    "slug": "international-oil-to-domestic-price",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-05-29T09:00:00+09:00",
-    "title": "국제유가가 오르면 주유소 가격은 언제 오를까",
-    "description": "정유사 공급가와 재고, 환율이 만드는 시간차.",
-    "excerpt": "정유사 공급가와 재고, 환율이 만드는 시간차.",
+    "title": "국제유가에서 국내 주유소 가격까지, 2주의 메커니즘",
+    "description": "국제유가 변화가 국내 주유소 가격에 반영되는 경로와 시차를 단계별로 설명합니다.",
+    "excerpt": "국제유가 변화가 국내 주유소 가격에 반영되는 경로와 시차를 단계별로 설명합니다.",
     "date": "05.29",
     "minutes": "5분",
     "mainKeyword": "국제유가 국내 주유소 가격",
@@ -160,13 +160,13 @@
     ]
   },
   {
-    "slug": "regional-fuel-price-gap",
+    "slug": "regional-fuel-price-comparison-june",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-05-28T09:00:00+09:00",
-    "title": "지역별 기름값 차이는 왜 계속 벌어질까",
-    "description": "물류비·경쟁 밀도·상권 구조로 보는 가격 격차.",
-    "excerpt": "물류비·경쟁 밀도·상권 구조로 보는 가격 격차.",
+    "title": "부산·대구·광주, 6월 유가 비교",
+    "description": "부산, 대구, 광주 유가를 비교할 때 봐야 할 도시 구조, 이동 동선, 평균 대비 차이를 정리합니다.",
+    "excerpt": "부산, 대구, 광주 유가를 비교할 때 봐야 할 도시 구조, 이동 동선, 평균 대비 차이를 정리합니다.",
     "date": "05.28",
     "minutes": "6분",
     "mainKeyword": "지역별 유가 비교",
@@ -180,13 +180,13 @@
     ]
   },
   {
-    "slug": "budget-gas-station-vs-normal",
+    "slug": "cheap-gas-station-vs-regular-annual-savings",
     "status": "published",
     "legacy": true,
     "publishedAt": "2026-05-27T09:00:00+09:00",
-    "title": "알뜰주유소와 일반 주유소, 어디가 더 유리할까",
-    "description": "가격만 보지 말고 접근성·품질·대기시간까지 비교합니다.",
-    "excerpt": "가격만 보지 말고 접근성·품질·대기시간까지 비교합니다.",
+    "title": "알뜰주유소 vs 일반 주유소, 1년이면 얼마 차이?",
+    "description": "알뜰주유소와 일반 주유소 가격 차이를 월 주유량 기준으로 계산하고 선택 기준을 정리합니다.",
+    "excerpt": "알뜰주유소와 일반 주유소 가격 차이를 월 주유량 기준으로 계산하고 선택 기준을 정리합니다.",
     "date": "05.27",
     "minutes": "5분",
     "mainKeyword": "알뜰주유소 일반 주유소 차이",

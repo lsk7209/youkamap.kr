@@ -6,6 +6,9 @@ const domain = "https://youkamap.kr";
 const articlePath = path.join(root, "content", "articles.json");
 const articles = JSON.parse(fs.readFileSync(articlePath, "utf8"));
 
+const analytics = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-2PB8D7610M"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2PB8D7610M');</script>`;
+
 const autoAds = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050601904412736" crossorigin="anonymous"></script>`;
 
 function esc(value) {
@@ -45,26 +48,32 @@ function layout({ title, description, canonical, body, extraHead = "" }) {
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonical)}" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
   <link rel="stylesheet" href="/styles/blog.css" />
-  <link rel="stylesheet" href="/styles/article.css" />
+  <link rel="stylesheet" href="/styles/posts.css" />
+  <link rel="alternate" type="application/rss+xml" title="유가지도 블로그" href="/feed.xml" />
+  ${analytics}
   ${autoAds}
   ${extraHead}
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/">유가지도</a>
-    <nav aria-label="주요 메뉴">
-      <a href="/">홈</a>
-      <a href="/blog/">블로그</a>
-      <a href="/contact.html">문의</a>
-    </nav>
-  </header>
+  <div class="blog-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="유가지도 홈"><span class="brand-mark">유</span>유가지도</a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="/">홈</a>
+        <a href="/blog/">블로그</a>
+        <a href="/about/">소개</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </header>
+  </div>
   ${body}
   <footer class="site-footer">
     <strong>유가지도</strong>
     <p>주유소 가격과 유가 흐름을 생활비 관점에서 정리합니다.</p>
-    <nav aria-label="푸터 메뉴"><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a><a href="/feed.xml">RSS</a></nav>
+    <nav class="footer-links" aria-label="푸터 메뉴"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a><a href="/feed.xml">RSS</a></nav>
   </footer>
 </body>
 </html>`;
@@ -253,7 +262,7 @@ function articleHtml(article, index) {
     <section class="article-cta">
       <h2>다음에 같이 읽기</h2>
       <p>${esc(article.mainKeyword)}을 확인한 뒤에는 지역 평균과 정책 변수를 함께 보면 판단이 더 안정적입니다.</p>
-      <div><a class="button" href="/blog/">유가 글 더 보기</a><a class="button button--ghost" href="/blog/fuel-tax-cut-extension/">유류세 흐름 보기</a></div>
+      <div class="article-cta__actions"><a class="btn btn-teal btn-sm" href="/blog/">유가 글 더 보기</a><a class="btn btn-ghost btn-sm" href="/blog/fuel-tax-cut-extension/">유류세 흐름 보기</a></div>
     </section>
     <section class="faq-section">
       <h2>자주 묻는 질문</h2>
@@ -291,7 +300,7 @@ function blogIndex() {
 }
 
 function sitemap() {
-  const urls = [`${domain}/`, `${domain}/blog/`, ...published.map((article) => `${domain}/blog/${article.slug}/`), `${domain}/privacy.html`, `${domain}/contact.html`];
+  const urls = [`${domain}/`, `${domain}/blog/`, ...published.map((article) => `${domain}/blog/${article.slug}/`), `${domain}/privacy/`, `${domain}/contact/`, `${domain}/about/`, `${domain}/terms/`];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${url}</loc></url>`).join("\n")}\n</urlset>\n`;
 }
 
