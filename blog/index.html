@@ -11,21 +11,28 @@
   <meta property="og:description" content="주유소 가격, 유류세, 지역별 유가, 차량 유지비를 운전자 관점에서 정리한 유가지도 블로그입니다." />
   <meta property="og:url" content="https://youkamap.kr/blog/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
   <link rel="stylesheet" href="/styles/blog.css" />
-  <link rel="stylesheet" href="/styles/article.css" />
+  <link rel="stylesheet" href="/styles/posts.css" />
+  <link rel="alternate" type="application/rss+xml" title="유가지도 블로그" href="/feed.xml" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2PB8D7610M"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2PB8D7610M');</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050601904412736" crossorigin="anonymous"></script>
   
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/">유가지도</a>
-    <nav aria-label="주요 메뉴">
-      <a href="/">홈</a>
-      <a href="/blog/">블로그</a>
-      <a href="/contact.html">문의</a>
-    </nav>
-  </header>
+  <div class="blog-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="유가지도 홈"><span class="brand-mark">유</span>유가지도</a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="/">홈</a>
+        <a href="/blog/">블로그</a>
+        <a href="/about/">소개</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </header>
+  </div>
   <main class="blog-page"><section class="blog-hero"><h1>유가 블로그</h1><p>기름값을 숫자가 아니라 실제 주유 판단으로 바꿔 읽습니다.</p></section><section class="post-grid"><a class="post-card" href="/blog/fuel-price-before-car-buying/">
     <div class="post-card__visual post-card__visual--ever"><span>📈</span></div>
     <div class="post-card__body">
@@ -930,12 +937,12 @@
     <div class="post-card__visual post-card__visual--news"><span>📰</span></div>
     <div class="post-card__body">
       <span class="tag tag--news">정책</span>
-      <h2>유류세 인하 연장되면 기름값은 얼마나 달라질까</h2>
-      <p>정부 유류세 조정이 휘발유·경유 가격에 반영되는 흐름을 운전자 관점에서 정리했습니다.</p>
+      <h2>유류세 인하 연장, 7월부터 무엇이 어떻게 바뀌나</h2>
+      <p>유류세 인하 연장으로 7월부터 무엇이 바뀌는지, 적용 시점과 주유소 가격 반영 시차를 정리합니다.</p>
       <div class="post-card__meta"><span>06.04</span><span>6분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/self-service-gas-station-cheaper/">
+<a class="post-card" href="/blog/self-service-gas-station-price-gap/">
     <div class="post-card__visual post-card__visual--tip"><span>💡</span></div>
     <div class="post-card__body">
       <span class="tag tag--tip">절약팁</span>
@@ -944,12 +951,12 @@
       <div class="post-card__meta"><span>06.04</span><span>3분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/seoul-district-gasoline-map/">
+<a class="post-card" href="/blog/seoul-district-gasoline-price-map/">
     <div class="post-card__visual post-card__visual--region"><span>📍</span></div>
     <div class="post-card__body">
       <span class="tag tag--region">지역가이드</span>
-      <h2>서울 25개 구 휘발유 가격 지도</h2>
-      <p>가장 비싼 구와 가장 싼 구, 그 차이는 리터당 134원.</p>
+      <h2>서울 25개 구 휘발유 가격 지도 읽는 법</h2>
+      <p>서울 구별 휘발유 가격 차이를 평균 대비 비교 방식으로 해석하고 이동 가치 판단 기준을 정리합니다.</p>
       <div class="post-card__meta"><span>06.04</span><span>5분</span></div>
     </div>
   </a>
@@ -962,7 +969,7 @@
       <div class="post-card__meta"><span>06.03</span><span>4분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/oil-price-trend-july/">
+<a class="post-card" href="/blog/july-fuel-price-outlook/">
     <div class="post-card__visual post-card__visual--ever"><span>📈</span></div>
     <div class="post-card__body">
       <span class="tag tag--ever">에버그린</span>
@@ -971,7 +978,7 @@
       <div class="post-card__meta"><span>06.02</span><span>6분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/highway-gas-station-expensive/">
+<a class="post-card" href="/blog/highway-gas-station-price/">
     <div class="post-card__visual post-card__visual--tip"><span>🛣️</span></div>
     <div class="post-card__body">
       <span class="tag tag--tip">절약팁</span>
@@ -989,37 +996,37 @@
       <div class="post-card__meta"><span>05.30</span><span>7분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/international-oil-to-local-price/">
+<a class="post-card" href="/blog/international-oil-to-domestic-price/">
     <div class="post-card__visual post-card__visual--news"><span>🌍</span></div>
     <div class="post-card__body">
       <span class="tag tag--news">유가뉴스</span>
-      <h2>국제유가가 오르면 주유소 가격은 언제 오를까</h2>
-      <p>정유사 공급가와 재고, 환율이 만드는 시간차.</p>
+      <h2>국제유가에서 국내 주유소 가격까지, 2주의 메커니즘</h2>
+      <p>국제유가 변화가 국내 주유소 가격에 반영되는 경로와 시차를 단계별로 설명합니다.</p>
       <div class="post-card__meta"><span>05.29</span><span>5분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/regional-fuel-price-gap/">
+<a class="post-card" href="/blog/regional-fuel-price-comparison-june/">
     <div class="post-card__visual post-card__visual--region"><span>🗺️</span></div>
     <div class="post-card__body">
       <span class="tag tag--region">지역가이드</span>
-      <h2>지역별 기름값 차이는 왜 계속 벌어질까</h2>
-      <p>물류비·경쟁 밀도·상권 구조로 보는 가격 격차.</p>
+      <h2>부산·대구·광주, 6월 유가 비교</h2>
+      <p>부산, 대구, 광주 유가를 비교할 때 봐야 할 도시 구조, 이동 동선, 평균 대비 차이를 정리합니다.</p>
       <div class="post-card__meta"><span>05.28</span><span>6분</span></div>
     </div>
   </a>
-<a class="post-card" href="/blog/budget-gas-station-vs-normal/">
+<a class="post-card" href="/blog/cheap-gas-station-vs-regular-annual-savings/">
     <div class="post-card__visual post-card__visual--tip"><span>💡</span></div>
     <div class="post-card__body">
       <span class="tag tag--tip">절약팁</span>
-      <h2>알뜰주유소와 일반 주유소, 어디가 더 유리할까</h2>
-      <p>가격만 보지 말고 접근성·품질·대기시간까지 비교합니다.</p>
+      <h2>알뜰주유소 vs 일반 주유소, 1년이면 얼마 차이?</h2>
+      <p>알뜰주유소와 일반 주유소 가격 차이를 월 주유량 기준으로 계산하고 선택 기준을 정리합니다.</p>
       <div class="post-card__meta"><span>05.27</span><span>5분</span></div>
     </div>
   </a></section></main>
   <footer class="site-footer">
     <strong>유가지도</strong>
     <p>주유소 가격과 유가 흐름을 생활비 관점에서 정리합니다.</p>
-    <nav aria-label="푸터 메뉴"><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a><a href="/feed.xml">RSS</a></nav>
+    <nav class="footer-links" aria-label="푸터 메뉴"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a><a href="/feed.xml">RSS</a></nav>
   </footer>
 </body>
 </html>
